@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CUTECH Students | Student Portfolio Showcase</title>
+    <link rel="stylesheet" href="experiment-fixed.css" />
+    <link rel="shortcut icon" href="images/cutech logo.jpg" />
+  </head>
+  <body id="top">
+    <!-- Site header and navigation -->
+    <header class="site-header">
+      <!--nav section begins here-->
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">
+            <a href="index.html">
+              <img src="images/cutech logo.jpg" alt="CUTECH logo" />
+            </a>
+          </div>
+
+          <div class="main-menu">
+            <ul>
+              <li>
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <a href="#about">About Us</a>
+              </li>
+              <li>
+                <a href="#student-grid">Our Projects</a>
+              </li>
+              <li>
+                <a class="btn btn-light" href="#site-footer">Explore</a>
+              </li>
+            </ul>
+          </div>
+          <!--Hamburger Button-->
+          <button
+            class="hamburger-button"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+          <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+            <ul>
+              <li>
+                <a href="#">Home</a>
+              </li>
+              <li>
+                <a href="#about">About Us</a>
+              </li>
+              <li>
+                <a href="#student-grid">Projects</a>
+              </li>
+              <li>
+                <a class="btn btn-light" href="#site-footer">Explore</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!--Nav section ends here-->
+    </header>
+
+    <!--hero section-->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-heading text-xxl">
+            <span>Building Websites</span> That Matters At All Time.
+          </h1>
+          <p class="hero-text text-xl">
+            Looking for reliable web services that cost not more than your
+            pocket.
+          </p>
+          <div class="hero-buttons">
+            <a href="#student-grid" class="btn btn-primary">Explore Projects</a>
+            <a href="#site-footer" class="btn">Connect with us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="hero-2" id="about">
+      <div class="container-sm">
+        <div class="main">
+          <div class="main-text">
+            <marquee
+              behavior="slide"
+              direction="left"
+              scrollamount="1"
+              loop="2"
+            >
+              <p>Welcome to our website</p>
+            </marquee>
+            <h2>HELLO I AM <span>ENYERIBE EMMANUEL CHIJIOKE</span></h2>
+            <p>
+              I am an instructor and aspiring web developer passionate about
+              technology, programming and creating beautiful websites like the
+              one you are seeing.
+            </p>
+            <p>
+              Throughout my stay as an instructor at CUTECH, I have always
+              learnt to put my students first in the training. I tried as much
+              as I could do to see that they dirty their hands with projects
+              that matters, By so doing they have been able to build this
+              website as a general group project under my supervision. Not only
+              did they have a general project, they have also been able to build
+              an individual projects that showcases their creativity and
+              potentials as passionate Web Developers and Software Engineers.
+            </p>
+          </div>
+          <div class="main-img">
+            <img src="images/Alaska.jpg" alt="Instructor profile placeholder" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="hero-3">
+      <div class="header">
+        <p>OUR PROJECTS</p>
+        <p class="small-header">
+          A Gallery that showcases some of our past Projects
+        </p>
+      </div>
+      <label class="visually-hidden" for="student-search"
+        >Search students by name</label
+      >
+      <input
+        type="search"
+        id="student-search"
+        class="student-search"
+        placeholder="Search students by name..."
+        autocomplete="off"
+      />
+      <div class="skillcard" id="student-grid" aria-live="polite">
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/Ezenabo somto.jpeg"
+            alt="Placeholder portrait for Ezenabo Somto"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Ezenabo Somtochukwu Patrick</h3>
+            <p class="student-role">CCTSH/2026/B2-5133</p>
+            <p class="student-role">Web Development Student</p>
+
+            <p class="student-bio">
+              A student learning to create useful and responsive websites.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a
+              class="student-link"
+              href="https://zedcorp2.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My Work</a
+            >
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/student-placeholder.svg"
+            alt="Placeholder portrait for Aneke Sean"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Aneke Sean</h3>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              Interested in designing and building creative web pages.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Web Design</span>
+            </div>
+            <a
+              class="student-link"
+              href=""
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My Work</a
+            >
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/julius.jpeg"
+            alt="Portrait for Chinonso Julius Okechukwu"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Chinonso Julius Okechukwu</h3>
+            <p class="student-role">CCTSH/2026/B2-1591</p>
+            <p class="student-role">Web Development Student</p>
+
+            <p class="student-bio">
+              Learning the fundamentals of frontend development through
+              practice.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a
+              class="student-link"
+              href="https://my-final-personal-project-at-cutech.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My Work</a
+            >
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/opara michael.jpeg"
+            alt="Placeholder portrait for Opara Michael"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Opara Michael</h3>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-role">CCTSH/2026/B2-0144</p>
+
+            <p class="student-bio">
+              Building confidence by working on practical class projects.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+            <a
+              class="student-link"
+              href="https://final-cutech-project-by-power-mike.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My Work</a
+            >
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/.jpg"
+            alt="Placeholder portrait for Student Five"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Nnedu Emmanuel</h3>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              Enjoys learning how websites are structured and styled.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+            <span class="student-link coming-soon">Portfolio Coming Soon</span>
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/student-placeholder.svg"
+            alt="Placeholder portrait for Student Six"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Cosmos Favour</h3>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              Exploring web design and creating simple user interfaces.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Web Design</span>
+            </div>
+            <a
+              class="student-link"
+              href="https://student-site-url.example"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My Work</a
+            >
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/student-placeholder.svg"
+            alt="Placeholder portrait for Student Seven"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Ogbodo Uchechukwu</h3>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              Practising frontend skills with small website projects.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a
+              class="student-link"
+              href="https://student-site-url.example"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My Work</a
+            >
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/student-placeholder.svg"
+            alt="Placeholder portrait for Student Eight"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Ekwo Somtochukwu Vera</h3>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              Learning to turn ideas into working web pages.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+            <a
+              class="student-link"
+              href="https://ekwo-somto-vera-last-cutech-project.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My Work</a
+            >
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/ruby precious.jpeg"
+            alt="Placeholder portrait for Chukwuma-Ruby Precious Chiemerie"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Chukwuma-Ruby Precious Chiemerie</h3>
+            <p class="student-role">CCTSH/2026/B2-0951</p>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              Interested in building responsive websites for different screens.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a
+              class="student-link"
+              href="https://first-portfolio-hosted.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My Work</a
+            >
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/student-placeholder.svg"
+            alt="Placeholder portrait for Student Ten"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Ezeoha Henry</h3>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              Developing practical skills through individual and group work.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+            <span class="student-link coming-soon">Portfolio Coming Soon</span>
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/nwafor emmanuel.jpeg"
+            alt="Placeholder portrait for Nwafor Emmanuel"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Nwafor Emmanuel</h3>
+          <p class="student-role">CCTSH/2026/B2-5071</p>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              Learning the tools and techniques used in frontend development.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+              <a
+              class="student-link"
+              href="https://emzy-portfolio.netlify.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My Work</a
+            >
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/eren.jpeg"
+            alt="Placeholder portrait for Chimeremeze Nkemakolam Goodluck"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Chimeremeze Nkemakolam Goodluck</h3>
+            <p class="student-role">CCTSH/2026/ B2-5498</p>
+
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              A learner interested in technology and creative problem-solving.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Web Design</span>
+            </div>
+                        <a
+              class="student-link"
+              href="https://eren-stiudio.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View My Work</a
+            >
+          </div>
+        </article>
+        <article class="student-card">
+          <img
+            class="student-image"
+            src="images/student-placeholder.svg"
+            alt="Placeholder portrait for Student Thirteen"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3>Robinson Michelle</h3>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              A learner interested in technology and creative problem-solving.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Web Design</span>
+            </div>
+            <span class="student-link coming-soon">Portfolio Coming Soon</span>
+          </div>
+        </article>
+         <article class="student-card">
+          <img
+            class="student-image"
+            src="images/student-placeholder.svg"
+            alt="Placeholder portrait for Student Thirteen"
+            loading="lazy"
+          />
+          <div class="student-info">
+            <h3></h3>
+            <p class="student-role">Web Development Student</p>
+            <p class="student-bio">
+              A learner interested in technology and creative problem-solving.
+            </p>
+            <div class="student-skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Web Design</span>
+            </div>
+            <span class="student-link coming-soon">Portfolio Coming Soon</span>
+          </div>
+        </article>
+      </div>
+      <p class="student-empty" id="student-empty" hidden>
+        No students found. Try another name.
+      </p>
+    </section>
+
+    <!-- Footer section -->
+    <footer class="site-footer" id="site-footer">
+      <marquee behavior="" direction="">
+        This is a Demo website built by our Students @ CUTECH Group Enugu East
+        Branch, a sub-branch of Abakpa main office. Under the supervision of
+        their instructor, Alaska.
+      </marquee>
+      <div class="footer-container">
+        <div class="footer-about">
+          <h2>CUTECH Students</h2>
+          <p>
+            Learning, building and sharing our creativity through technology.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <a href="#top">Home</a>
+          <a href="#student-grid">Our Projects</a>
+        </div>
+        <div class="footer-contact">
+          <h3>Explore</h3>
+          <p>Discover the individual projects created by our students.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CUTECH Abakpa Students. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="experiment-fixed.js" defer></script>
+  </body>
+</html>
