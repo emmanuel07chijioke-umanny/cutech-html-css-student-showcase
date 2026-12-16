@@ -107,6 +107,8 @@ span {
   margin: 15px 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
 }
 .main-text > p {
   text-align: center;
@@ -639,6 +641,9 @@ footer[id] {
 .main-img img {
   border-radius: 10px;
   object-fit: cover;
+  margin: auto;
+  display: flex;
+  justify-content: center;
 }
 .student-card {
   transition: 0.3s;
@@ -646,9 +651,9 @@ footer[id] {
   flex-direction: column;
   height: 100%;
 }
-.student-card:hover{
+.student-card:hover {
   transform: scale(1.05);
-  box-shadow:-10px  10px 10px #0606ee93;
+  box-shadow: -10px 10px 10px #0606ee93;
 }
 .student-info {
   display: flex;
